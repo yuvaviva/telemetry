@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+config.json
+*.h5
+*.tmp
+.DS_Store
